@@ -1,0 +1,14 @@
+{
+  "name": "warhammer-data-browser",
+  "version": "1.0.0",
+  "description": "Warhammer 40k 10th Edition data browser and downloader",
+  "scripts": {
+    "download": "node downloader.js",
+    "dev": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "preview": "cd client && npm run preview"
+  },
+  "keywords": ["warhammer", "40k", "wahapedia", "datasheets"],
+  "author": "",
+  "license": "MIT"
+}
